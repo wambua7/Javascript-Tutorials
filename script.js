@@ -12,6 +12,9 @@
 
 //call back function => a function passed inside another function .
 
+
+// Javascript Event Listeners
+
 const button = document.getElementById("clear-btn");
 const message = document.getElementById("message");
 
@@ -33,6 +36,15 @@ const display = document.getElementById("welcome");
 }
 // clickBtn.addEventListener("click", function(){displayName()});  similar to the below code.
 clickBtn.addEventListener("click", () => {displayName()});
+
+
+const username = document.getElementById("username");
+const greeting = document.getElementById("greeting");
+
+username.addEventListener("input",() => {
+  greeting.textContent = `Hello , ${username.value}`  //value method picks the user's input
+})
+
 
 
 let name ="John";
