@@ -10,6 +10,31 @@
 
 // console.log("The final price is " + final_price + "KES");
 
+//call back function => a function passed inside another function .
+
+const button = document.getElementById("clear-btn");
+const message = document.getElementById("message");
+
+button.addEventListener("click", function (){
+  message.textContent = "You clicked the button.";
+})
+
+const clickBtn = document.getElementById("click-btn");
+const display = document.getElementById("welcome");
+
+
+  const displayName = () => {
+  const name = "Bryan";
+  let results = ""
+  for (let i = 0 ; i < 5 ; i++){
+      results = `${results}Welcome ${name} to Javascript Event Listeners.`
+  }
+  display.textContent = results.trim();
+}
+// clickBtn.addEventListener("click", function(){displayName()});  similar to the below code.
+clickBtn.addEventListener("click", () => {displayName()});
+
+
 let name ="John";
 let county="Nairobi";
 let country ="Kenya";
@@ -47,7 +72,7 @@ let user_name="Kwetu bonje";
 // })
 
 const startBtn = document.getElementById("start-btn");
-    const resultsList = document.getElementById("results");
+const resultsList = document.getElementById("results");
 
     function runNumberLoop() {
       resultsList.innerHTML = "";
