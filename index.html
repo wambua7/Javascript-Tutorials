@@ -6,25 +6,133 @@
   <title>Number Loop Demo</title>
   <style>
     body {
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 600px;
-      margin: 3rem auto;
-      padding: 0 1rem;
-      line-height: 1.5;
-    }
-    button {
-      padding: 0.6rem 1.2rem;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-    ul {
-      padding-left: 1.25rem;
-    }
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 1.5rem;
+            color: #1a202c;
+        }
+
+        .field {
+            margin-bottom: 1rem;
+        }
+
+        label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.35rem;
+            color: #374151;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 0.6rem;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+
+        .checkbox-field {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .checkbox-field input {
+            width: auto;
+        }
+
+        .checkbox-field label {
+            margin-bottom: 0;
+            font-weight: 400;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            padding: 0.65rem 0.85rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: #374151;
+        }
+
+        .empty-msg {
+            color: #6b7280;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        button {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: #2563eb;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        #result {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            white-space: pre-line;
+        }
+
+        .error {
+            color: #dc2626;
+        }
+
+        .success {
+            color: #16a34a;
+        }
+        img {
+            width: 30%;
+            height: 30%;
+        }
   </style>
-  <script src="script.js" type="text/javascript" defer></script>
+  <!-- <script src="script.js" type="text/javascript" defer></script> -->
+  <script src="dom.js" type="text/javascript" defer></script>
 </head>
 <body>
-  <h1>While Loop Number Prompt</h1>
+   
+  <!-- <h1>While Loop Number Prompt</h1>
   <p>Click the button below to start prompting for numbers. Type <strong>exit</strong> or click <strong>Cancel</strong> to stop.</p>
   <button id="start-btn" type="button">Start Loop</button>
 
@@ -33,10 +141,97 @@
   <button id="clear-btn" type="button">Clear results</button>
   <p id="message"></p>
 
-  <button id="click-btn" type="button">Click Me</button>
+  <button id="click-btn" type="button">Click Me</button> 
   <p id="welcome"></p>
    
   <input type="text" placeholder="Enter your name" id="username">
-  <p id="greeting"></p>
+  <p id="greeting"></p> -->
+
+  <div class="container">
+        <h1 id="shop-title">Registration Form</h1>
+        <p class="info">Demo paragraph</p>
+        <p class="info">Demo paragraph</p>
+        <p class="info">Demo paragraph</p>
+        <p class="info">Demo paragraph</p>
+
+        <div id="container">
+            <h3 id="message">This should be removed</h3>
+        </div>
+
+        <div>
+            <ul id="lists">
+                <li id="done">Html</li>
+                <li >Javascript</li>
+                <li id="complete">Css</li>
+            </ul>
+        </div>
+
+        <img src="logo.jpg" alt="a logo" id="profile">
+
+        <!-- <form id="registrationForm">
+            <div class="field">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Jane Doe" required>
+            </div>
+            <div class="field">
+                <label for="username">User Name</label>
+                <input type="text" id="username" placeholder="Jane Doe" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="jane@example.com" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+1 555 123 4567" required>
+            </div>
+
+            <div class="field">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" required>
+            </div>
+
+            <div class="field">
+                <label for="gender">Gender</label>
+                <select id="gender" required>
+                    <option value="">Select gender</option>
+                    <option value="Female">Female</option>
+                    <option value="Male">Male</option>
+                    <option value="Non-binary">Non-binary</option>
+                    <option value="Prefer not to say">Prefer not to say</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <input type="password" id="password" minlength="8" placeholder="At least 8 characters" required>
+            </div>
+
+            <div class="field">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" minlength="8" placeholder="Re-enter password" required>
+            </div>
+
+            <div class="checkbox-field">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">I agree to the Terms and Conditions</label>
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="result"></p>
+        <h2 >Saved Users</h2>
+        <ul id="userList"></ul>
+        <button id="clearStorage" class="clear-btn" type="button">Clear Users</button>
+           <div>
+        <button id="saveBtn">Save Name</button>
+        <h2 id="greetings">Greetings</h2>
+        <button id="clearButton">Clear Name</button>
+    </div> -->
+    </div>
+ 
 </body>
 </html>

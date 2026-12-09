@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Propagation</title>
+</head>
+<body>
+    <div id="container">
+        <h2>Student Card</h2>
+        <button id="btn">submit</button>
+    </div>
+    <a href="https://www.google.com" id="link">Click</a>
+    <form method="submit" id="form">
+        <label for="name">First Name</label>
+        <input 
+            type="text"
+            id="name" 
+            placeholder="Enter your name..." 
+            aria-labelledby="name" >
+        <button type="submit">Submit</button>    
+    </form>
+    <p id="para"></p>
+    <script src="events.js" type="text/javascript"></script>
+</body>
+</html>
