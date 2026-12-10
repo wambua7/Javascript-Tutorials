@@ -28,3 +28,12 @@ console.log(typeof name);
 
 let emptyValue=null;
 console.log(typeof emptyValue);
+
+
+//filter
+scores = [50,80,65,90,30,75,50,87,76,40]
+
+const passed = scores.filter( (score) => {
+    return score >= 75;
+});
+console.log(passed);
